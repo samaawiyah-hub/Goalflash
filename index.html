@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoalFlash | AI Football Match Reports & Highlights</title>
+    <meta
+      name="description"
+      content="GoalFlash publishes AI-powered football match reports, latest scores, and highlight videos across top leagues."
+    />
+    <meta
+      name="keywords"
+      content="football news, soccer reports, AI match report, premier league, champions league highlights"
+    />
+    <meta property="og:title" content="GoalFlash - AI Football News" />
+    <meta
+      property="og:description"
+      content="Latest AI-generated football reports, trending matches, and YouTube highlights."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://your-username.github.io/goalflash/" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="brand" href="index.html">GoalFlash</a>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="Search team, match, or league..." aria-label="Search matches" />
+        </div>
+      </div>
+      <div class="ticker" aria-label="Latest results ticker">
+        <div id="tickerTrack" class="ticker-track"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section container">
+        <div class="hero-content">
+          <p class="eyebrow">AI-Powered Football Journalism</p>
+          <h1>Instant match reports the final whistle blows</h1>
+          <p>
+            GoalFlash automatically turns match data into polished football stories, key stats,
+            and highlight coverage.
+          </p>
+          <a class="btn-primary" href="#latest">Explore latest matches</a>
+        </div>
+      </section>
+
+      <section id="leagueCategories" class="section container">
+        <div class="section-head">
+          <h2>League categories</h2>
+          <p>Filter by top competitions</p>
+        </div>
+        <div class="chip-grid" id="leagueChips"></div>
+      </section>
+
+      <section id="latest" class="section container">
+        <div class="section-head">
+          <h2>Latest match reports</h2>
+          <p>Newest stories generated first</p>
+        </div>
+        <div id="latestMatches" class="card-grid"></div>
+      </section>
+
+      <section id="trending" class="section container">
+        <div class="section-head">
+          <h2>Trending matches</h2>
+          <p>Most talked-about fixtures</p>
+        </div>
+        <div id="trendingMatches" class="card-grid compact"></div>
+      </section>
+
+      <section id="highlights" class="section container">
+        <div class="section-head">
+          <h2>Highlight videos</h2>
+          <p>Watch the best moments</p>
+        </div>
+        <div id="highlightVideos" class="video-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="currentYear"></span> GoalFlash. Built for GitHub Pages.</p>
+        <p>Data from football APIs + AI-generated editorial summaries.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

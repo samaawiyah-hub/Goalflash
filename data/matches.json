@@ -1,0 +1,134 @@
+[
+  {
+    "id": "pl-ars-mci-2026-03-14",
+    "league": "Premier League",
+    "kickoff": "2026-03-14T19:45:00Z",
+    "headline": "Arsenal edge Manchester City in title race thriller",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Manchester City",
+    "homeScore": 3,
+    "awayScore": 2,
+    "homeLogo": "images/logo-arsenal.svg",
+    "awayLogo": "images/logo-man-city.svg",
+    "image": "images/match-premier.svg",
+    "summary": "A dramatic late winner at the Emirates keeps Arsenal top in a five-goal classic.",
+    "stats": {
+      "possession": "51% - 49%",
+      "shots": "15 - 13",
+      "shotsOnTarget": "7 - 5",
+      "xG": "2.1 - 1.8"
+    },
+    "youtube": "https://www.youtube.com/embed/2Vv-BfVoq4g",
+    "trending": true
+  },
+  {
+    "id": "ucl-rma-int-2026-03-13",
+    "league": "UEFA Champions League",
+    "kickoff": "2026-03-13T20:00:00Z",
+    "headline": "Real Madrid outlast Inter to reach quarter-finals",
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Inter",
+    "homeScore": 2,
+    "awayScore": 1,
+    "homeLogo": "images/logo-real-madrid.svg",
+    "awayLogo": "images/logo-inter.svg",
+    "image": "images/match-ucl.svg",
+    "summary": "Vinicius Jr. and Bellingham inspired Real Madrid to a composed knockout win.",
+    "stats": {
+      "possession": "55% - 45%",
+      "shots": "17 - 10",
+      "shotsOnTarget": "8 - 3",
+      "xG": "2.4 - 0.9"
+    },
+    "youtube": "https://www.youtube.com/embed/fLexgOxsZu0",
+    "trending": true
+  },
+  {
+    "id": "lal-fcb-atm-2026-03-12",
+    "league": "La Liga",
+    "kickoff": "2026-03-12T18:30:00Z",
+    "headline": "Barcelona dominate derby battle against Atlético",
+    "homeTeam": "Barcelona",
+    "awayTeam": "Atlético Madrid",
+    "homeScore": 2,
+    "awayScore": 0,
+    "homeLogo": "images/logo-barcelona.svg",
+    "awayLogo": "images/logo-atletico.svg",
+    "image": "images/match-laliga.svg",
+    "summary": "Barcelona controlled tempo throughout and sealed all three points with clinical finishing.",
+    "stats": {
+      "possession": "62% - 38%",
+      "shots": "14 - 7",
+      "shotsOnTarget": "6 - 2",
+      "xG": "1.9 - 0.7"
+    },
+    "youtube": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+    "trending": false
+  },
+  {
+    "id": "sa-mil-juv-2026-03-11",
+    "league": "Serie A",
+    "kickoff": "2026-03-11T19:00:00Z",
+    "headline": "Milan and Juventus share points in tense tactical duel",
+    "homeTeam": "AC Milan",
+    "awayTeam": "Juventus",
+    "homeScore": 1,
+    "awayScore": 1,
+    "homeLogo": "images/logo-milan.svg",
+    "awayLogo": "images/logo-juventus.svg",
+    "image": "images/match-seriea.svg",
+    "summary": "A compact midfield contest ended level after second-half set-piece drama.",
+    "stats": {
+      "possession": "49% - 51%",
+      "shots": "11 - 11",
+      "shotsOnTarget": "4 - 4",
+      "xG": "1.1 - 1.2"
+    },
+    "youtube": "https://www.youtube.com/embed/lTRiuFIWV54",
+    "trending": false
+  },
+  {
+    "id": "bun-bvb-bay-2026-03-10",
+    "league": "Bundesliga",
+    "kickoff": "2026-03-10T17:30:00Z",
+    "headline": "Bayern survive Dortmund surge in Der Klassiker",
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "Bayern Munich",
+    "homeScore": 2,
+    "awayScore": 3,
+    "homeLogo": "images/logo-dortmund.svg",
+    "awayLogo": "images/logo-bayern.svg",
+    "image": "images/match-bundesliga.svg",
+    "summary": "Bayern's relentless transitions proved decisive despite Dortmund's late pressure.",
+    "stats": {
+      "possession": "47% - 53%",
+      "shots": "12 - 16",
+      "shotsOnTarget": "5 - 7",
+      "xG": "1.5 - 2.2"
+    },
+    "youtube": "https://www.youtube.com/embed/09R8_2nJtjg",
+    "trending": true
+  },
+  {
+    "id": "int-arg-bra-2026-03-09",
+    "league": "International matches",
+    "kickoff": "2026-03-09T21:00:00Z",
+    "headline": "Argentina beat Brazil in high-intensity South American showdown",
+    "homeTeam": "Argentina",
+    "awayTeam": "Brazil",
+    "homeScore": 2,
+    "awayScore": 1,
+    "homeLogo": "images/logo-argentina.svg",
+    "awayLogo": "images/logo-brazil.svg",
+    "image": "images/match-international.svg",
+    "summary": "World champions Argentina delivered a balanced display to take a statement victory.",
+    "stats": {
+      "possession": "48% - 52%",
+      "shots": "13 - 14",
+      "shotsOnTarget": "6 - 4",
+      "xG": "1.7 - 1.3"
+    },
+    "youtube": "https://www.youtube.com/embed/YQHsXMglC9A",
+    "trending": true
+  }
+]

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoalFlash Match Article</title>
+    <meta name="description" content="AI-generated football match article with scoreline, stats, and highlights." />
+    <meta property="og:type" content="article" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header simple">
+      <div class="container nav-wrapper">
+        <a class="brand" href="index.html">GoalFlash</a>
+        <a class="back-link" href="index.html">← Back to Home</a>
+      </div>
+    </header>
+
+    <main class="container article-layout section" id="articlePage">
+      <article id="articleContent" class="article-card"></article>
+      <aside>
+        <section class="related-card">
+          <h3>Related matches</h3>
+          <div id="relatedMatches" class="related-list"></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="currentYear"></span> GoalFlash</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
